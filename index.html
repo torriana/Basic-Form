@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>HTML form</title>
+</head>
+<body>
+    <form action="/" method="get">
+        <label for="username">Your name</label>
+        <input type="text" name="user-name" id="username">
+
+        <label for="useremail">Your email</label>
+        <input type="email" name="user-email" id="useremail">
+
+        <label for="userage">Your age</label>
+        <input type="number" step="1" name="user-age" id="userage">
+
+        <label for="userpassword">Your password</label>
+        <input type="password" name="user-password" id="password">
+
+        <label for="userbirthdate">Your birthdate</label>
+        <input type="date" name="user-birthdate" id="userbirthdate">
+
+        <h2>How should we verify your account?</h2>
+
+        <div class="form-control">
+            <input type="radio" name="verify" id="verify-text-msg" value="text-message">
+            <label for="verify-text-msg">Via text message (SMS)</label>
+        </div>
+
+        <div class="form-control">
+            <input type="radio" name="verify" id="verify-phone" value="phone">
+            <label for="verify-phone">Via Phone </label>
+        </div>
+
+        <div class="form-control">
+            <input type="radio" name="verify" id="verify-email" value="email">
+            <label for="verify-email">Via Email </label>
+        </div>
+
+        <button>Submit</button>
+    </form>
+</body>
+</html>
